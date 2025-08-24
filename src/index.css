@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-image: radial-gradient(#1a1a1a, #003333);
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+
+h1 {
+  color: aqua;
+}
+
+main {
+  padding: 1rem;
+  border: 1px solid grey;
+  border-radius: 8px;
+  min-width: 350px;
+  max-width: 480px;
+  background-color: #ffffe6;
+}
+
+article {
+  display: flex;
+  justify-content: space-between;
+}
+
+p {
+  margin-bottom: 0;
+  color: #016161;
+  font-weight: 600;
+}
+
+.answer {
+  color: maroon;
+  text-align: center;
+  font-weight: 300;
+  padding: 10px;
+  font-size: 1.2rem;
+}
+
+.answer:hover {
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: inset 0px 0px 0px 2px aqua;
+  background-color: beige;
+}
+
+form {
+  padding: 8px 0;
+}
+
+#voca {
+  font-size: 1.3rem;
+}
+
+.disabled {
+  pointer-events: none;
+  background-color: beige;
+  color: lightblue;
+  opacity: 1;
+}
+
+.timer {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.hibalista>li {
+  list-style: inside;
+  list-style-type: circle;
+  color: maroon;
+  padding: 5px;
+  border-bottom: 1px solid aquamarine;
+}
