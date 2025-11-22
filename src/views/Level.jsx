@@ -5,7 +5,7 @@ import { Input, Button, Divider, Progress } from "antd";
 import dictionary from "../datas";
 
 //const finish = dictionary.length / 2;
-const finish = 20;
+const finish = 10;
 
 class Level extends Component {
   state = {
